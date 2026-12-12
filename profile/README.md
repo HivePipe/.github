@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://hivepipe.ai/hivepipe.svg" alt="HivePipe" width="208" />
+  <img src="./hivepipe-logo.svg" alt="HivePipe" width="240" />
 </p>
 
-<h3 align="center">From idea to merged PR with AI agent pipelines</h3>
+<h3 align="center">Coordinate AI coding agents across machines, projects, and tasks</h3>
 
 <p align="center">
-  HivePipe turns product intent into structured PRDs, agent-ready tasks,
-  and merged pull requests for technical teams.
+  HivePipe helps teams coordinate AI coding agents across users’ machines, projects,
+  and tasks—from planning work to reviewing results.
 </p>
 
 ---
