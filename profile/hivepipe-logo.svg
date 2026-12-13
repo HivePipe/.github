@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="84" viewBox="0 0 360 84" fill="none" role="img" aria-labelledby="title">
-  <title id="title">HivePipe</title>
-  <g transform="translate(0 0)">
-    <path d="M8 8h12v20h20V8h12v68H40V40H20v36H8z" fill="#111b31"/>
-    <path d="M40 8h20c12 0 20 8 20 20s-8 20-20 20H40V36h20c5 0 8-3 8-8s-3-8-8-8H40z" fill="#111b31"/>
-    <path d="M40 28h12v12H40z" fill="#ff7547"/>
-  </g>
-  <text x="98" y="57" fill="#111b31" font-family="DM Sans, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-2">HivePipe</text>
-</svg>

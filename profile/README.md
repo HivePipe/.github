@@ -1,31 +1,27 @@
 <p align="center">
-  <img src="./hivepipe-logo.svg" alt="HivePipe" width="240" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HivePipe/.github/main/profile/hivepipe-logo-dark.svg" />
+    <img src="https://raw.githubusercontent.com/HivePipe/.github/main/profile/hivepipe-logo-light.svg" alt="HivePipe" width="300" />
+  </picture>
 </p>
 
-<h3 align="center">Coordinate AI coding agents across machines, projects, and tasks</h3>
+<h3 align="center">Your agents. Your machines. One place to get work done.</h3>
 
 <p align="center">
-  HivePipe helps teams coordinate AI coding agents across users’ machines, projects,
-  and tasks—from planning work to reviewing results.
+  HivePipe helps you coordinate coding agents across your machines and projects.
 </p>
 
 ---
 
 ### How it works
 
-1. **Idea** — Describe what you want to build in plain language
-2. **Structured PRD** — AI refines your intent into a detailed, codebase-aware PRD
-3. **Agent plan** — The PRD is broken into scoped tasks with acceptance criteria
-4. **Merged PR** — Agents execute the plan and deliver reviewed, tested pull requests
+1. **Connect your machines** — Bring the machines where your coding agents run.
+2. **Organize projects** — Keep your work together in one place.
+3. **Assign tasks** — Give coding agents work to do on your connected machines.
+4. **Follow and review** — Track runs and review the results.
 
-### Key capabilities
+HivePipe hosts the coordination layer; agents run on your connected machines. **Axle**, the open-source runtime, can also be self-hosted.
 
-- **Codebase-aware planning** — PRDs reference your actual architecture, patterns, and conventions
-- **Structured delivery** — Every task has clear scope, acceptance criteria, and test requirements
-- **Agent-orchestrated execution** — Plans are dispatched to coding agents that implement, test, and submit PRs
-- **Git-native controls** — Branch protection, review gates, and status checks keep humans in the loop
+### Get started
 
-### Links
-
-- [Website](https://hivepipe.ai) — Learn more about HivePipe
-- [Early access](https://hivepipe.ai/#early-access) — Sign up for early access
+[Join the waitlist](https://hivepipe.ai/) to hear when HivePipe is available.
